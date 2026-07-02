@@ -1,0 +1,2 @@
+# myself_management_system
+一个自己通过部分vibecoding来进行独立开发的后台管理系统demo
