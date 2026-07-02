@@ -24,7 +24,11 @@ media/
 # OS
 .DS_Store
 Thumbs.db
+management_system/ceshi.py
+项目安全与代码质量审计报告.md
 
 # Vue/Node
 django_blog_vue3_admin3/node_modules/
 django_blog_vue3_admin3/dist/
+management_system_vue3/node_modules/
+management_system_vue3/dist/
